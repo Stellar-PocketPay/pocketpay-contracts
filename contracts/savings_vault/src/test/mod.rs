@@ -27,6 +27,7 @@ mod maximum_lock_duration;
 mod minimum_deposit_amount;
 mod minimum_lock_duration;
 mod multi_lock_invariants;
+mod negative_amount_operations;
 mod negative_paths;
 mod pause;
 mod pause_state_read;
